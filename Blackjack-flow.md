@@ -6,7 +6,7 @@ Dealer deals cards, two face up to player(s), one face down and one face up to d
 
 Dealer checks for 21.  If 21, hand ends.
 
-In player order, wait for action: hit, stand, double down, split, fold (stand up?).
+In player order, wait for [[action]]: hit, stand, double down, split, fold (stand up?).
 Keep looping until player stands, busts after a hit, or folds (on all hands if one or more splits).
 Note if player busts or folds; they no longer matter for final score.
 

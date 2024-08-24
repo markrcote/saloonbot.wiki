@@ -4,11 +4,11 @@ The player will have to take actions on their turn (and possibly actions at othe
 
 Can only be executed when it is the player's hand.  Otherwise, all result in an error ("er it's not your turn").
 
-`/hit`: Dealer deals another card.  New total calculated.  Prompt new action, or turn ends.
-`/stand`: Turn ends.
-`[future] /split`: Returns error if more than two cards, or if cards not same rank.  Creates second hand for player.
-`[future] /doubledown`: Double bet, deal card, turn ends.
-`/surrender`: Only on first action.
+* `/hit`: Dealer deals another card.  New total calculated.  Prompt new action, or turn ends.
+* `/stand`: Turn ends.
+* `[future] /split`: Returns error if more than two cards, or if cards not same rank.  Creates second hand for player.
+* `[future] /doubledown`: Double bet, deal card, turn ends.
+* `/surrender`: Only on first action.
 
 Turn ends: if > 21, flag player as out for this hand.
 
